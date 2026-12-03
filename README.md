@@ -20,9 +20,9 @@ I'm a **Squarespace Circle Silver Partner**, and I fix, redesign and build Squar
 
 ### Repositories worth a look
 
-- [`squarespace-portfolio`](https://github.com/contactkunaddotech-ctrl/squarespace-portfolio): 35 website concepts across 13 industries, with live demos and case studies
-- [`squarespace-css-snippets`](https://github.com/contactkunaddotech-ctrl/squarespace-css-snippets): ready-to-paste CSS for common Squarespace 7.1 fixes
-- [`kunaddo-site`](https://github.com/contactkunaddotech-ctrl/kunaddo-site): front-end code from my studio portfolio website
+- [`squarespace-portfolio`](https://github.com/KunaddoDesignStudio/squarespace-portfolio): 35 website concepts across 13 industries, with live demos and case studies
+- [`squarespace-css-snippets`](https://github.com/KunaddoDesignStudio/squarespace-css-snippets): ready-to-paste CSS for common Squarespace 7.1 fixes
+- [`kunaddo-site`](https://github.com/KunaddoDesignStudio/kunaddo-site): front-end code from my studio portfolio website
 
 ### Tools
 
